@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="form">
+        <h2>Hotel Reservation</h2>
+
+        <input id="name" placeholder="Name">
+
+        <select id="roomType">
+            <option value="50">Standard - $50</option>
+            <option value="100">Deluxe - $100</option>
+            <option value="150">VIP - $150</option>
+        </select>
+
+        <input id="days" type="number" placeholder="Days">
+
+        <button onclick="addBooking()">Book</button>
+
+        <h3>Booked: <span id="count">0</span></h3>
+        <h3>Income: $<span id="income">0</span></h3>
+    </div>
+
+    <div class="list">
+        <h2>Bookings</h2>
+        <div id="list"></div>
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+
+    <script src="./index.js"></script>
+    
+</body>
+</html>
